@@ -1,0 +1,34 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  background: #10172a;
+  color: #f5f7ff;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  overscroll-behavior: none;
+  touch-action: none;
+}
+
+.game-shell {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+}
+
+#game-canvas {
+  display: block;
+  width: min(100vw, 177.7778vh);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #182440;
+}
