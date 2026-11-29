@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    width: 100%;
+    background: url(background.png);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    font-family:  sans-serif;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+    padding: 180px 170px;
+}
+
+.navbar .logo{
+    width: 50px;
+    height: auto;
+    cursor: pointer;
+    margin-top: -3%;
+    margin-left: -2%;
+}
+
+ul{
+       margin-top: -4%;
+}
+
+ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+}
+
+.nav-links{
+    margin-right: 5%;
+    gap:20px;
+    display: flex;
+}
